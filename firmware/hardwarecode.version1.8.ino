@@ -6,12 +6,13 @@
  */
 
 /******* BLYNK CONFIGURATION *******/
-#define BLYNK_TEMPLATE_ID "TMPxxxxxxxxxxxR"
+#define BLYNK_AUTH_TOKEN "..."
+#define BLYNK_TEMPLATE_ID "..."
 #define BLYNK_TEMPLATE_NAME "EV Charging Monitor 2"
-#define BLYNK_AUTH_TOKEN "UmnH49lY-xxxxxxxxxxxx6czkFdF9Xd"
 #define BLYNK_PRINT Serial
 
 /******* LIBRARIES *******/
+#include "secrets.h"
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
 #include <OneWire.h>
