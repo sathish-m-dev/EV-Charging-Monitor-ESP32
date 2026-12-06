@@ -21,8 +21,8 @@
 #include <Adafruit_SSD1306.h>
 
 /******* WiFi CREDENTIALS *******/
-char ssid[] = "ESPTEST";
-char pass[] = "12345678";
+char ssid[] = WIFI_SSID;
+char pass[] = WIFI_PASS;
 
 /******* OLED CONFIGURATION *******/
 #define SCREEN_WIDTH 128
