@@ -37,6 +37,13 @@ EV-Charging-Monitor-ESP32/
 ## Project Status
 Prototype development and firmware testing.
 
+- [x] Firmware development
+- [x] Initial firmware compilation
+- [x] OLED and sensor testing
+- [x] Battery monitoring simulation code
+- [ ] Further testing and calibration
+- [ ] Final hardware validation
+
 ## Security
 Credentials and Wi-Fi passwords are excluded from the public repository.
 
