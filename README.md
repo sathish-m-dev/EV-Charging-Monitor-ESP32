@@ -20,13 +20,24 @@ An ESP32-based EV battery monitoring prototype designed to monitor important bat
 
 ## Repository Structure
 ```text
+
 EV-Charging-Monitor-ESP32/
+│
 ├── firmware/
 │   ├── hardwarecode.version1.8.ino
 │   ├── secrets.example.h
 │   └── README.md
+│
+├── simulation/
+│   ├── battery_monitor_test.ino
+│   └── README.md
+│
+├── docs/
+│   └── README.md
+│
 ├── .gitignore
 └── README.md
+
 ```
 
 ## Development Tools
