@@ -4,7 +4,6 @@
  * Platform: ESP32
  * ========================================================
  */
-
 /******* BLYNK CONFIGURATION *******/
 #define BLYNK_AUTH_TOKEN "..."
 #define BLYNK_TEMPLATE_ID "..."
